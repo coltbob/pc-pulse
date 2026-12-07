@@ -34,7 +34,7 @@ programmer: explain in plain English, do the technical work for them, and keep c
 - To share PC Pulse with someone else, copy the folder **without** the personal files listed above.
 
 ## GitHub
-- Original copy: https://github.com/coltbob/pc-pulse (private; the owner invites people).
+- Original copy: https://github.com/coltbob/pc-pulse (public: anyone can download it; only the owner can change it).
 - `.gitignore` is an **allow-list**: everything is ignored except the program files it names. When you add a new
   program file or folder, add a `!/name` line for it, or it won't be uploaded. Never un-ignore the personal files above.
 - Owner uploading changes: commit with a plain-English message and push to `main`.

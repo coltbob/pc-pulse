@@ -32,7 +32,6 @@ or click the gear icon (top right) in PC Pulse > **Add desktop shortcut**.
 ### Something went wrong?
 | You see | Do this |
 |---|---|
-| "404" or "page not found" when clicking Download | Sign in to GitHub and accept the invite email you got from GitHub first. |
 | "Python could not be installed automatically" | It opens python.org: click **Download Python**, open the file and click **Install**. Restart your PC, then do Step 3 again. |
 | "Install failed" | Take a photo of the black window and send it to whoever shared PC Pulse with you, or ask Claude. |
 | Nothing opens | Look by the clock (bottom right) for the PC Pulse icon. Right-click it > Open. |

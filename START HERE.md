@@ -11,7 +11,7 @@ Windows 10 or 11 only.
 ## 1. Install it (about 5 minutes)
 
 1. **Get the files.** On https://github.com/coltbob/pc-pulse click the green **Download PC Pulse** button
-   (accept the GitHub invite email first). Or use a zip someone sent you.
+   (no GitHub account needed). Or use a zip someone sent you.
    Then open **Downloads**, right-click the zip > **Extract All…** > **Extract**. Keep that folder.
    Using Claude Desktop? You can instead ask Claude *"clone github.com/coltbob/pc-pulse into my Documents folder"*,
    which also makes getting updates easy (see section 4 below).
