@@ -32,3 +32,12 @@ programmer: explain in plain English, do the technical work for them, and keep c
 - Comments say *why* (often with a date and the real-world bug that caused the change). Keep that style.
 - Never put keys or personal details in code: they belong in `config.json`.
 - To share PC Pulse with someone else, copy the folder **without** the personal files listed above.
+
+## GitHub
+- Original copy: https://github.com/coltbob/pc-pulse (private; the owner invites people).
+- `.gitignore` is an **allow-list**: everything is ignored except the program files it names. When you add a new
+  program file or folder, add a `!/name` line for it, or it won't be uploaded. Never un-ignore the personal files above.
+- Owner uploading changes: commit with a plain-English message and push to `main`.
+- A friend's own copy: getting updates = `git pull` from the original (merge their own edits, keep `config.json` etc.).
+  If they want their own GitHub copy, fork it rather than pushing to the original.
+
