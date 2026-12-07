@@ -1,0 +1,5 @@
+{
+  "steam_api_key": "PASTE_YOUR_KEY",
+  "steam_id64": "PASTE_YOUR_17_DIGIT_ID",
+  "lhm_url": "http://localhost:8085/data.json"
+}

@@ -1,0 +1,20 @@
+# Allow-list: ignore everything, then let only PC Pulse's program files through.
+# Keeps personal files out of GitHub for good: config.json (keys, Spotify login), pulse.db (history), voice.log,
+# errors.log, reports/, models/, window-profile/ (browser cookies), share/, graphify-out/.
+# Adding a new program file? Add a "!name" line for it below (Claude does this when it adds one).
+/*
+!/.gitignore
+!/app.py
+!/README.md
+!/START HERE.md
+!/CLAUDE.md
+!/config.example.json
+!/requirements.txt
+!/Start PC Pulse.bat
+!/Make share zip.bat
+!/make_share_zip.py
+!/pcpulse.ico
+!/static/
+!/tests/
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+flask
+psutil
+requests
+pystray
+pillow
+tzdata
+obsws-python
+winrt-Windows.Media.Control
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage.Streams
