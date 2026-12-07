@@ -1,10 +1,51 @@
 # PC Pulse
 
-**New here? Read `START HERE.md` first.**
+A dashboard for your gaming PC: temperatures, PC health, Steam playtime, a safe junk cleaner, game clips,
+Spotify controls and **Bobby**, a voice assistant you talk to by saying "Hey Bobby". Windows 10 or 11.
+
+<p align="center">
+  <a href="https://github.com/coltbob/pc-pulse/archive/refs/heads/main.zip"><img src="docs/download-button.svg" alt="Download PC Pulse" width="360"></a>
+</p>
+
+## How to install (4 easy steps, about 5 minutes)
+
+### Step 1. Download it
+Click the green **Download PC Pulse** button above. A file called **`pc-pulse-main.zip`** goes to your **Downloads** folder.
+
+### Step 2. Unzip it
+Open your **Downloads** folder. **Right-click** `pc-pulse-main.zip`, choose **Extract All…**, then click **Extract**.
+A new folder opens. Keep this folder: PC Pulse lives in it.
+
+### Step 3. Start PC Pulse
+In that folder (open the `pc-pulse-main` folder inside it if you see one), double-click **`Start PC Pulse`**.
+
+- If a blue box says **"Windows protected your PC"**: click **More info**, then **Run anyway**.
+  It shows that because PC Pulse is homemade, not because anything is wrong.
+- If a black window says **"PC Pulse needs Python"**: press any key. It installs Python for you (1 to 2 minutes).
+  If Windows asks "Do you want to allow this app to make changes?", click **Yes**.
+- The first time, it then installs a few small things. Wait about 1 minute.
+
+### Step 4. Done!
+The PC Pulse window opens by itself. To open it again later, double-click `Start PC Pulse` again,
+or click the gear icon (top right) in PC Pulse > **Add desktop shortcut**.
+
+### Something went wrong?
+| You see | Do this |
+|---|---|
+| "404" or "page not found" when clicking Download | Sign in to GitHub and accept the invite email you got from GitHub first. |
+| "Python could not be installed automatically" | It opens python.org: click **Download Python**, open the file and click **Install**. Restart your PC, then do Step 3 again. |
+| "Install failed" | Take a photo of the black window and send it to whoever shared PC Pulse with you, or ask Claude. |
+| Nothing opens | Look by the clock (bottom right) for the PC Pulse icon. Right-click it > Open. |
+
+Want temps, Steam stats, "Hey Bobby" or to change PC Pulse with Claude? Read **[START HERE.md](START%20HERE.md)**.
+
+---
+
+## Full details
 
 Local dashboard (Jarvis-style) for PC stats, health checks, Steam playtime, temperature alerts, a reversible game boost and a safe cleaner. Runs only on your machine (127.0.0.1) with a tray icon.
 
-## Setup (Windows)
+## Setup details (Windows)
 1. Install Python (python.org), then double-click `Start PC Pulse.bat`. It installs the requirements and starts the app.
 2. **CPU temps and fan speeds:** run LibreHardwareMonitor as administrator, then Options > Remote Web Server > Run (port 8085). In the same menu turn on Run On Windows Startup and Start Minimized. NVIDIA GPU stats work without it (nvidia-smi).
 3. **Steam playtime:** in the dashboard, open Settings > Steam, paste your API key (steamcommunity.com/dev/apikey) and your 17-digit SteamID64, press Save and sync. Set your Steam profile's Game details to Public. The details are saved in `config.json` on your PC.

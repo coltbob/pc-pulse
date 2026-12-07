@@ -1,9 +1,21 @@
 @echo off
 cd /d "%~dp0"
-where python >nul 2>nul
+rem "python --version" instead of "where python": new PCs have a Microsoft Store shortcut named python that
+rem only opens the Store, and "where" counted it as installed.
+python --version >nul 2>nul
 if errorlevel 1 (
-  echo Python is not installed yet.
-  echo Get it from python.org, tick Add python.exe to PATH on the first screen, then double-click this file again.
+  echo PC Pulse needs Python, a free program from python.org. It is not on this PC yet.
+  echo Press any key to install it now. It takes 1 to 2 minutes.
+  pause >nul
+  winget install -e --id Python.Python.3.13 --scope user --silent --accept-package-agreements --accept-source-agreements
+  rem the new install is not on this window's PATH yet: add its folders so the rest of this file can use it
+  set "PATH=%LOCALAPPDATA%\Programs\Python\Python313;%LOCALAPPDATA%\Programs\Python\Python313\Scripts;%PATH%"
+)
+python --version >nul 2>nul
+if errorlevel 1 (
+  echo Python could not be installed automatically.
+  echo Opening python.org: install Python from there, restart your PC, then double-click Start PC Pulse again.
+  start "" https://www.python.org/downloads/
   pause
   exit /b
 )

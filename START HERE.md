@@ -10,18 +10,13 @@ Windows 10 or 11 only.
 
 ## 1. Install it (about 5 minutes)
 
-1. **Get the files**, one of these ways:
-   - **From GitHub** (lets you get updates later): accept the invite email from GitHub, then either
-     - on https://github.com/coltbob/pc-pulse press the green **Code** button > **Download ZIP**, or
-     - better, if you use Claude Desktop: in the Code tab ask Claude *"clone github.com/coltbob/pc-pulse into my Documents folder"*.
-   - **From a zip someone sent you.**
-
-   **Unzip** it somewhere you'll keep it, for example `Documents\PC Pulse`.
-   (Right-click the zip > Extract All. Don't run it from inside the zip.)
-2. **Install Python** from https://www.python.org/downloads/
-   On the first install screen, **tick "Add python.exe to PATH"** before pressing Install.
-3. Double-click **`Start PC Pulse.bat`** in the folder.
-   The first time it installs what it needs (about a minute), then the PC Pulse window opens.
+1. **Get the files.** On https://github.com/coltbob/pc-pulse click the green **Download PC Pulse** button
+   (accept the GitHub invite email first). Or use a zip someone sent you.
+   Then open **Downloads**, right-click the zip > **Extract All…** > **Extract**. Keep that folder.
+   Using Claude Desktop? You can instead ask Claude *"clone github.com/coltbob/pc-pulse into my Documents folder"*,
+   which also makes getting updates easy (see section 4 below).
+2. Double-click **`Start PC Pulse`** in the folder. If it says PC Pulse needs Python, press any key and it installs it for you.
+   The first time it installs what it needs (a minute or two), then the PC Pulse window opens.
    If Windows shows "Windows protected your PC", press **More info > Run anyway**. That appears because
    the file is homemade, not because anything is wrong.
 
